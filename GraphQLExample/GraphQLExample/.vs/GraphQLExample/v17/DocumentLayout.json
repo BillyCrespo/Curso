@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|d:\\cursos\\net\\graphqlexample\\graphqlexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|d:\\cursos\\net\\graphqlexample\\graphqlexample\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|d:\\cursos\\net\\graphqlexample\\graphqlexample\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|solutionrelative:models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|d:\\cursos\\net\\graphqlexample\\graphqlexample\\graphql\\4.inputs\\editbookinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|solutionrelative:graphql\\4.inputs\\editbookinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|d:\\cursos\\net\\graphqlexample\\graphqlexample\\graphql\\4.inputs\\addbookinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|solutionrelative:graphql\\4.inputs\\addbookinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|d:\\cursos\\net\\graphqlexample\\graphqlexample\\graphql\\3.mutations\\bookmutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|solutionrelative:graphql\\3.mutations\\bookmutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|d:\\cursos\\net\\graphqlexample\\graphqlexample\\graphql\\2.queries\\bookquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|solutionrelative:graphql\\2.queries\\bookquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|d:\\cursos\\net\\graphqlexample\\graphqlexample\\graphql\\1.types\\booktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{639E9230-FD21-446F-A8E8-35AB00965172}|GraphQLExample.csproj|solutionrelative:graphql\\1.types\\booktype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:43:15.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:43:12.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:43:07.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditBookInput.cs",
+              "DocumentMoniker": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\4.Inputs\\EditBookInput.cs",
+              "RelativeDocumentMoniker": "GraphQL\\4.Inputs\\EditBookInput.cs",
+              "ToolTip": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\4.Inputs\\EditBookInput.cs",
+              "RelativeToolTip": "GraphQL\\4.Inputs\\EditBookInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:43:06.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddBookInput.cs",
+              "DocumentMoniker": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\4.Inputs\\AddBookInput.cs",
+              "RelativeDocumentMoniker": "GraphQL\\4.Inputs\\AddBookInput.cs",
+              "ToolTip": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\4.Inputs\\AddBookInput.cs",
+              "RelativeToolTip": "GraphQL\\4.Inputs\\AddBookInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:43:05.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookMutation.cs",
+              "DocumentMoniker": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\3.Mutations\\BookMutation.cs",
+              "RelativeDocumentMoniker": "GraphQL\\3.Mutations\\BookMutation.cs",
+              "ToolTip": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\3.Mutations\\BookMutation.cs",
+              "RelativeToolTip": "GraphQL\\3.Mutations\\BookMutation.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:43:01.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookQuery.cs",
+              "DocumentMoniker": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\2.Queries\\BookQuery.cs",
+              "RelativeDocumentMoniker": "GraphQL\\2.Queries\\BookQuery.cs",
+              "ToolTip": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\2.Queries\\BookQuery.cs",
+              "RelativeToolTip": "GraphQL\\2.Queries\\BookQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:42:58.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookType.cs",
+              "DocumentMoniker": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\1.Types\\BookType.cs",
+              "RelativeDocumentMoniker": "GraphQL\\1.Types\\BookType.cs",
+              "ToolTip": "D:\\cursos\\Net\\GraphQLExample\\GraphQLExample\\GraphQL\\1.Types\\BookType.cs",
+              "RelativeToolTip": "GraphQL\\1.Types\\BookType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:42:46.432Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
